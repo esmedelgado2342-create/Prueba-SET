@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="./style/index.css">
+    <link rel="shortcut icon" href="./img/_icon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="card">
+        <div class="contendor">
+            <img class="img" src="./img/user_icon.png" alt="">
+            <h1 class="title">Regístrate</h1>
+            <p class="text">Completa correctamente los siguientes datos personales.</p>
+    </div>
+    <input type="text" id="id"  placeholder="12345">
+    <p class="field-title">Nombre</p>
+    <input type="text" id="nombre" placeholder="Introduce tu nombre" >
+
+    <p class="field-title">Apellido</p>
+    <input type="text" id="apellido" placeholder="Introduce tu apellido">
+
+    <p class="field-title">Año de nacimiento</p>
+    <input type="number" id="fecha" placeholder="Año de nacimiento">
+
+    <button id="guardar2">Registrar SETDOC</button>
+
+    <div class="contenedor2">
+        <input type="text" id="input_collection" placeholder="Coleccion">
+        <input type="text" id="input_id" placeholder="ID documento">
+        <button id="buscar">Buscar</button>
+        <div id="resultado"></div>
+    </div>
+   
+    <script type="module" src="./js/index.js"></script>
+</body>
+</html>

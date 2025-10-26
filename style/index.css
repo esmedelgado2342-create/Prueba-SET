@@ -1,0 +1,82 @@
+body{
+    background-color:#424261;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+    gap: 12px;
+    padding: 55px;
+    box-sizing: border-box;
+}
+
+.card {
+    background: #ffff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 20px 24px rgba(0, 0, 0, 0.53);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+
+@font-face {
+    font-family: "nunito";
+    src: url(../font/Nunito-Regular.ttf);
+}
+
+@font-face {
+    font-family: "poppins";
+    src: url(../font/Poppins-Bold.ttf);
+}
+
+.img{
+    display: block;
+    margin: 0 auto; 
+    max-width: 100%;
+    height: 80px;
+
+}
+
+.title{
+    font-family: poppins;
+    text-align: center;
+}
+
+.text{
+    font-family: nunito;
+    font-size: 15px;
+    text-align: center;
+}
+
+.field-title{
+    font-family: poppins;
+    align-self: flex-start;
+    margin-bottom: 5px;
+}
+
+input {
+  padding: 0.7rem;
+  border: 1px solid #d2d1d1;
+  border-radius: 10px;
+  background-color: #f6f5f5;
+
+}
+
+button {
+  width: 200px;
+  padding: 5px;
+  font-family: poppins;
+  background-color:#424261;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#guardar { 
+    display: block; 
+    margin-top: 10px; 
+}
